@@ -21,7 +21,7 @@ Numbered files in an entity/state directory are ordered frames and share a consi
 - `items/potions/`, `items/ui-and-effects/`, and `items/coins-and-stacks/` — separate icons in source order. The row/column suffix preserves each item’s source position.
 - `terrain/grass-dirt/` — six separate terrain pieces; `terrain/cave/scene.png` is the actual cave artwork, not a sheet background.
 
-`src/Main.java` loads the knight walk/attack frames, goblin and slime animations, coin/XP/potion/sword pickups, grass tile, and cave scene at runtime. Start the game from the project directory so the `assets/` folder can be found; `java Main --self-test` checks asset loading and core gameplay logic without opening the window.
+`src/Main.java` loads the knight walk/attack frames, goblin and slime animations, coin/XP/potion/sword pickups, grass tile, and cave scene at runtime. Start the game from the project directory so the `assets/` folder can be found; after compiling into `out`, run `java -cp out Main --self-test` to check asset loading and core gameplay without opening the window.
 
 ## First playable controls
 
